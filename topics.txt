@@ -1,0 +1,23 @@
+Core concepts
+
+list vs. tuple: Lists are mutable (can be changed), ordered sequences, 
+while tuples are immutable and ordered. Tuples are often used for fixed collections of items that shouldn't be changed, 
+while lists are for collections that need to be modified. 
+
+Memory Management: Python uses a combination of automatic garbage collection and reference counting to manage memory. 
+It uses a private heap space for memory allocation and a reference count to keep track of the number of references to an object. 
+
+*args and ` kwargs`**: *args allows a function to accept a variable number of non-keyword arguments as a tuple, 
+while **kwargs accepts a variable number of keyword arguments as a dictionary. 
+
+is vs. ==: == checks for equality of value, while is checks for equality of identity (if two variables point to the exact same object in memory). 
+Decorators: Decorators are a powerful feature that allows you to add new functionality to an existing object without modifying its structure, 
+often used for logging, access control, and more. They use the @ syntax. 
+
+Generators: Generators are a simpler way to create iterators using a function with yield instead of return. 
+They produce items one at a time and only when needed, which can save memory for large sequences. 
+List Comprehensions: A concise way to create lists. Instead of a traditional for loop, you can write [expression for item in iterable if condition].
+
+C3 Linearization
+
+Serialization
